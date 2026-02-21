@@ -1,0 +1,13 @@
+azure-functions>=1.18.0
+azure-identity>=1.25.1
+azure-search-documents>=11.6.0
+azure-monitor-opentelemetry>=1.8.3
+azure-storage-blob>=12.27.1
+langchain>=1.2.0
+langchain-community>=0.4.1
+langchain-openai>=1.1.6
+langgraph>=1.0.5
+python-dotenv>=1.2.1
+requests>=2.32.5
+yt-dlp>=2025.1.12
+pydantic>=2.12.5
